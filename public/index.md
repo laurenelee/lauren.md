@@ -54,7 +54,7 @@ curious to shipped, and I measure whether they got there._
 
 ## Current work
 
-I host the [CodeNewbie Podcast](https://dev.to/codenewbie) for
+I host the [CodeNewbie Podcast](https://www.codenewbie.org/) for
 [Major League Hacking](https://www.mlh.com/) and [DEV](https://www.dev.to/). I shape the season's
 format and guest lineup, interview the guests, and run the show's social
 accounts. Season 28 premieres December 2, 2026.
@@ -173,7 +173,7 @@ More at <https://dev.to/lolocoding>.
 
 ## Podcast
 
-I host the [CodeNewbie Podcast](https://dev.to/codenewbie) for Major League
+I host the [CodeNewbie Podcast](https://www.codenewbie.org/) for Major League
 Hacking and DEV, starting with season 28 in December 2026. The season is about
 building with AI, for new developers and career changers.
 
