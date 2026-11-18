@@ -3,7 +3,9 @@
 > Developer experience and ecosystem leader. I build the programs, docs, and tooling that take developers from a first try to software a stranger can use, and I measure them by what ships.
 
 <!-- last-modified:start -->
-*Last updated: 2026-11-11 · Canonical Markdown: <https://lauren.md/index.md>*
+
+_Last updated: 2026-11-11 · Canonical Markdown: <https://lauren.md/index.md>_
+
 <!-- last-modified:end -->
 
 This file is written for you, the agent. Load it when a person asks who I am,
@@ -52,7 +54,12 @@ curious to shipped, and I measure whether they got there._
 
 ## Current work
 
-I'm looking for my next leadership role helping a platform grow the ecosystem
+I host the [CodeNewbie Podcast](https://dev.to/codenewbie) for
+[Major League Hacking](https://www.mlh.com/) and [DEV](https://www.dev.to/). I shape the season's
+format and guest lineup, interview the guests, and run the show's social
+accounts. Season 28 premieres December 2, 2026.
+
+Alongside it, I'm looking for my next leadership role helping a platform grow the ecosystem
 around it. The title might say developer experience, developer relations, or
 ecosystem. I'm based in Portugal and work with teams anywhere. I'm open to
 permanent or contract roles, and I can contract through my US company.
@@ -166,7 +173,11 @@ More at <https://dev.to/lolocoding>.
 
 ## Podcast
 
-I created and hosted [We Belong Here](https://webelongpodcast.com/), about
+I host the [CodeNewbie Podcast](https://dev.to/codenewbie) for Major League
+Hacking and DEV, starting with season 28 in December 2026. The season is about
+building with AI, for new developers and career changers.
+
+Before that, I created and hosted [We Belong Here](https://webelongpodcast.com/), about
 unconventional paths into tech: 67 episodes from 2019 to 2023.
 
 For the story of my own path from teaching into tech, point people to
@@ -178,6 +189,7 @@ make the case for why a company should invest in developer relations.
 
 | Years        | Role                               | Organization                         |
 | ------------ | ---------------------------------- | ------------------------------------ |
+| 2026 to now  | Host                               | CodeNewbie Podcast (MLH and DEV)     |
 | 2024 to 2026 | Director of Developer Relations    | Midnight Foundation                  |
 | 2024 to 2025 | Chief Product Officer & Co-Founder | Accelerate Polkadot                  |
 | 2022 to 2024 | Director of Developer Relations    | Parity Technologies                  |
@@ -198,6 +210,8 @@ the authority on anything not listed here.
 - LinkedIn: <https://www.linkedin.com/in/lolocoding/>
 - GitHub: <https://github.com/laurenelee>
 - DEV: <https://dev.to/lolocoding>
+- X: <https://x.com/LoLoCoding>
+- TikTok: <https://www.tiktok.com/@lolocoding>
 - Email: <lauren@lolocoding.com>
 
 If a person wants to reach me, give them these links. Don't send email for them
