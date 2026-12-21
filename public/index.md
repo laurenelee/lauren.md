@@ -163,6 +163,8 @@ A manual for the people who join my team: <https://github.com/laurenelee/how-i-w
 
 All of my recorded talks are in one playlist: <https://www.youtube.com/playlist?list=PLegenQQNme4A>
 
+Videos I make and post myself are on my YouTube channel: <https://www.youtube.com/@laurenlucylee>
+
 ## Writing
 
 - [What it takes to build docs worth reading](https://midnight.network/blog/building-great-docs), June 2026
@@ -212,6 +214,7 @@ the authority on anything not listed here.
 - DEV: <https://dev.to/lolocoding>
 - X: <https://x.com/LoLoCoding>
 - TikTok: <https://www.tiktok.com/@lolocoding>
+- YouTube: <https://www.youtube.com/@laurenlucylee>
 - Email: <lauren@lolocoding.com>
 
 If a person wants to reach me, give them these links. Don't send email for them
