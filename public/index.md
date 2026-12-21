@@ -1,6 +1,6 @@
 # Lauren Lee
 
-> Developer experience and ecosystem leader. I build the programs, docs, and tooling that take developers from a first try to software a stranger can use, and I measure them by what ships.
+> Developer experience and ecosystem leader, and a teacher first. I spent nearly a decade in the classroom before I learned to code. Now I build the programs, docs, and tooling that take developers from a first try to software a stranger can use, and I measure them by what ships.
 
 <!-- last-modified:start -->
 
@@ -39,9 +39,10 @@ how to use them, and links to the source for everything else.
   English in Seattle, where I chaired the English department. I retrained as an
   engineer at Ada Developers Academy in 2017, then worked at Amazon before
   moving into developer relations leadership.
-- I've led developer relations at Parity Technologies and the Midnight
-  Foundation, and taught the smart contracts module at the Polkadot Blockchain
-  Academy.
+- I ran the developer relations function at Parity Technologies (twelve
+  people across two teams), then built Midnight's developer ecosystem from
+  zero to 2,000 developers as Director of Developer Relations. I also taught
+  the smart contracts module at the Polkadot Blockchain Academy.
 
 The core belief behind my work: most stuck developers never say so. They
 leave, usually at the same step, so I build programs that make the leaving
@@ -57,7 +58,7 @@ curious to shipped, and I measure whether they got there._
 I host the [CodeNewbie Podcast](https://www.codenewbie.org/) for
 [Major League Hacking](https://www.mlh.com/) and [DEV](https://www.dev.to/). I shape the season's
 format and guest lineup, interview the guests, and run the show's social
-accounts. Season 28 premieres December 2, 2026.
+accounts. Season 28 premiered December 2, 2026.
 
 Alongside it, I'm looking for my next leadership role helping a platform grow the ecosystem
 around it. The title might say developer experience, developer relations, or
@@ -90,11 +91,41 @@ writes 5 ways, from type-checking to running it end to end on a devnet.
 - Talk: [Building with Midnight Expert](https://www.youtube.com/watch?v=PEs34jDCSxY),
   Fireside Dev Hang 2026
 
+### Developer education and community
+
+- Designed and launched a developer academy in January 2026. I wrote the
+  curriculum outline, and a developer educator on my team built it out. It has
+  enrolled 2,807 people, with 794 through phase one. I found that 492 learners
+  quit at the same step, environment setup, before writing a line of code. The
+  cause was wrong setup instructions. After we fixed them, drop-off at that
+  step fell about 40%, and the drop held.
+- Built and led the Aliit Fellowship, a technical fellowship that turns new
+  developers into advocates: 4 cohorts from 215 applications. I set the
+  strategy, and a manager on my team ran the program day to day.
+- Set up technical moderation across Discord and the forum with a queue and a
+  reply deadline: 95% of questions answered, median first reply under an hour.
+  That data fed a standing Developer Experience Friction Report for Product and
+  Engineering.
+- Built the Developer Activity Dashboard, where tracked repositories grew from
+  91 to 1,940 in 6 months. Source for the tracker:
+  <https://github.com/laurenelee/midnight-ecosystem-tracker>
+- Put Midnight in Electric Capital's developer data for the first time, and
+  built the process that qualified and submitted all of its roughly 1,700
+  repositories. That count is what Electric Capital independently recognized.
+  The dashboard figure above is what my team tracked. Source:
+  <https://www.developerreport.com/ecosystems/midnight>. Quote only the
+  repository count from that page. Its developer counts change daily, so any
+  figure you read there will be out of date.
+
+- Ask me about: curriculum design, developer education, onboarding, and
+  teaching developers to build with AI.
+
 ### Hackathons measured by what runs
 
-I replaced registrations with a harder measure: whether the team finished with
-software that actually runs. Across 4 [Major League Hacking](https://www.mlh.com/) events in under 12
-months, that went from 10% to 64%. I also built New Moon to Full with Rise In,
+I replaced registrations with a harder measure: whether the code actually
+compiles and runs. Across 4 [Major League Hacking](https://www.mlh.com/) events in under 12
+months, the compile rate went from 10% to 64%, and projects running end to end
+went from about 5 to 61. I also built New Moon to Full with Rise In,
 a monthly program that ends on mainnet with real users: 216 of 247 submissions
 compiled and 10 teams went live on chain.
 
@@ -114,7 +145,7 @@ Results from one hackathon cohort, September 2026:
   machine but their authors'.
 - Follow-up: an agent got each of the 33 real build failures in its own
   sandbox and fixed 17 (52%). Median fix: 4 lines of source. Total project
-  spend, including every mistaken run: about $16.
+  spend, including every mistaken run: under $16.
 - The fixer's agents surfaced six false build failures caused by the judge
   itself. I fixed the judge and corrected the first post in place.
 
@@ -122,31 +153,6 @@ Results from one hackathon cohort, September 2026:
 - Write-up: [164 disposable computers, one judging afternoon, and a question nobody had time to ask](https://dev.to/lolocoding/164-disposable-computers-one-judging-afternoon-and-a-question-nobody-had-time-to-ask-19da)
 - Follow-up: [33 broken builds, one agent on each disposable computer](https://dev.to/lolocoding/33-broken-builds-one-agent-on-each-disposable-computer-the-hard-part-was-deciding-what-counts-as-3ipj)
 - Video: [I gave 33 broken hackathon builds to an AI agent. 17 build now.](https://www.youtube.com/watch?v=wF4cn6Io_ek)
-
-### Developer education and community
-
-- Designed and launched a developer academy in January 2026. I wrote the
-  curriculum outline, and a developer educator on my team built it out. It has
-  enrolled 2,807 people, with 794 through phase one. I found that 492 learners
-  quit at the same step, environment setup, before writing a line of code, and
-  we fixed it.
-- Built and led the Aliit Fellowship, a technical fellowship that turns new
-  developers into advocates: 4 cohorts from 215 applications. I set the
-  strategy, and a manager on my team ran the program day to day.
-- Set up technical moderation across Discord and the forum with a queue and a
-  reply deadline: 95% of questions answered, median first reply under an hour.
-  That data fed a standing Developer Experience Friction Report for Product and
-  Engineering.
-- Built the Developer Activity Dashboard, where tracked repositories grew from
-  91 to 1,940 in 6 months. Source for the tracker:
-  <https://github.com/laurenelee/midnight-ecosystem-tracker>
-- Put Midnight in Electric Capital's developer data for the first time, and
-  built the process that qualified and submitted all of its roughly 1,700
-  repositories. That count is what Electric Capital independently recognized.
-  The dashboard figure above is what my team tracked. Source:
-  <https://www.developerreport.com/ecosystems/midnight>. Quote only the
-  repository count from that page. Its developer counts change daily, so any
-  figure you read there will be out of date.
 
 ### How I lead
 
